@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Doomsday Drift — asteroid shooter</title>
+  <meta name="description" content="A neon asteroid space shooter. Clear the belt, survive the drift. A bilbodev.net game.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%2304070e'/><path d='M8 3 L13 12 L8 9.5 L3 12 Z' fill='none' stroke='%237dfcff' stroke-width='1.4'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="hud-group">
+      <span class="lbl">SCORE</span><span id="score">0</span>
+      <span class="lbl">BEST</span><span id="best">0</span>
+    </div>
+    <div class="hud-group">
+      <span id="lives"></span>
+      <span class="lbl">WAVE</span><span id="wave">0</span>
+      <button id="mute" type="button">SND ON</button>
+    </div>
+  </div>
+
+  <button id="warp" type="button">WARP</button>
+
+  <div id="overlay"></div>
+
+  <script src="game.js"></script>
+</body>
+</html>
